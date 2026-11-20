@@ -226,6 +226,11 @@ Goldman, Samuel, Jiayi Xin, Joules Provenzano, and Connor W. Coley.
 
 
 
+
+* **Modeling quantum information scrambling in realistic protein NMR experiments** [2026]  
+Alec F. White, Joseph Haslehurst, Daniel R. Moberg, Justin Provazza, Nicholas C. Rubin, Thomas E. O'Brien, Christian Bengs.  
+[arXiv:2611.23213(2026)](https://doi.org/10.48550/arXiv.2611.23213)  
+
 * **Public Database Leakage Distorts Model Rankings in Real-Spectra NMR Structure Elucidation** [2026]  
 Zihan Zhang, Mengxi Chen, Xuezhou Zhao, Yutao Guo, Dan Wu.  
 [J. Chem. Inf. Model.(2026)](https://doi.org/10.1021/acs.jcim.6c02552)  
