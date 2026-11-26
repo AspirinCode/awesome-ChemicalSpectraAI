@@ -154,7 +154,9 @@ Sorrentino, Salvatore, Alessandro Gussoni, Francesco Calcagno, Gioele Pasotti, D
 
 
 
-
+* **Convergent Fragmentation: A Shared Ion Vocabulary Limits Structure−Spectrum Fidelity** [2026]  
+Winnie Uritboonthai, Linh Hoang, Gary Siuzdak.  
+  [Anal. Chem.(2026)](https://doi.org/10.1021/acs.analchem.6c05402)  
 
 * **Unconstrained learning of equivariant atomistic properties** [2026]  
 Joseph W. Abbott, Paolo Pegolo, Pol Febrer, Michelangelo Domina, Sandra Saade, Matthias Kellner, Filippo Bigi, Philip Loche, Michele Ceriotti.  
