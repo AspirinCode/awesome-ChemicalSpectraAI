@@ -124,7 +124,9 @@ Koshelev, Daniil S.
 
 
 
-
+* **AdductMLib: A Machine Learning-Ready Library of 177,984 Compounds for Predicting Mass Spectrometry Adducts** [2026]  
+Xiaoyun Wang, Jianxian Sun, Yifan Jiang, Albina Bolotokova, Pranav Nair, Elizabeth Xu, Aled M. Edwards, Lifei Wang, Zhao-Xu Chen, Michał Koziarski, Hui Peng.  
+  [Anal. Chem.(2026)](https://doi.org/10.1021/acs.analchem.6c01642)  
 
 * **Unconstrained learning of equivariant atomistic properties** [2026]  
 Joseph W. Abbott, Paolo Pegolo, Pol Febrer, Michelangelo Domina, Sandra Saade, Matthias Kellner, Filippo Bigi, Philip Loche, Michele Ceriotti.  
