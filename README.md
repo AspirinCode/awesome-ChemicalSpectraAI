@@ -238,6 +238,11 @@ Goldman, Samuel, Jiayi Xin, Joules Provenzano, and Connor W. Coley.
 
 
 
+
+* **Multimodal spectroscopy-driven reconstruction of three-dimensional molecular structures using a conditional diffusion model** [2026]  
+Du, W., Qin, X., Shen, Y. et al.  
+[Nat Comput Sci (2026)](https://doi.org/10.1038/s43588-026-01087-6) | [code](https://github.com/QXH365/SpecDiffMol)| [Zenodo](https://doi.org/10.5281/zenodo.23059973)  
+
 * **Modeling quantum information scrambling in realistic protein NMR experiments** [2026]  
 Alec F. White, Joseph Haslehurst, Daniel R. Moberg, Justin Provazza, Nicholas C. Rubin, Thomas E. O'Brien, Christian Bengs.  
 [arXiv:2611.23213(2026)](https://doi.org/10.48550/arXiv.2611.23213)  
@@ -391,7 +396,9 @@ Xiaohu Guo.
 
 
 
-
+* **Multimodal spectroscopy-driven reconstruction of three-dimensional molecular structures using a conditional diffusion model** [2026]  
+Du, W., Qin, X., Shen, Y. et al.  
+[Nat Comput Sci (2026)](https://doi.org/10.1038/s43588-026-01087-6) | [code](https://github.com/QXH365/SpecDiffMol)| [Zenodo](https://doi.org/10.5281/zenodo.23059973)  
 
 * **Advancing Structure Elucidation with a Flexible Multi-Spectral AI Model** [2025]  
 Priessner, Martin, Richard J. Lewis, Isak Lemurell, Magnus J. Johansson, JonathanM Goodman, Jon Paul Janet, and Anna Tomberg.   
