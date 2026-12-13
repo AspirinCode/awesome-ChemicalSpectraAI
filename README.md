@@ -159,7 +159,9 @@ Sorrentino, Salvatore, Alessandro Gussoni, Francesco Calcagno, Gioele Pasotti, D
 
 
 
-
+* **Agentic AI for Structural Elucidation and Discovery of Drug Metabolites from Mass Spectrometry Data** [2026]  
+Xianghu Wang, Abubaker Patan, Haoqi Nina Zhao, Vincent Charron-Lamoureux, Yourae Shin, Daniel Petras, Yuhui Hong, Benjamin P. Bowen, Trent R. Northen, Pieter C. Dorrestein, Mingxun Wang.   
+[Journal American Chemical Society(2026)](https://doi.org/10.1021/jacs.6c12950) | [Zenodo](https://doi.org/10.5281/zenodo.23426584)  
 
 * **Convergent Fragmentation: A Shared Ion Vocabulary Limits Structure−Spectrum Fidelity** [2026]  
 Winnie Uritboonthai, Linh Hoang, Gary Siuzdak.  
