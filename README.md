@@ -239,7 +239,9 @@ Goldman, Samuel, Jiayi Xin, Joules Provenzano, and Connor W. Coley.
 
 
 
-
+* **NMRPeak: a cross-modal learning system for molecular structure elucidation** [2026]  
+Xu, F., Hu, J., Zou, J. et al.  
+[Nat Commun (2026)](https://doi.org/10.1038/s41467-026-79806-w) | [code](https://github.com/Colin-Jay/NMRPeak)  
 
 * **Multimodal spectroscopy-driven reconstruction of three-dimensional molecular structures using a conditional diffusion model** [2026]  
 Du, W., Qin, X., Shen, Y. et al.  
