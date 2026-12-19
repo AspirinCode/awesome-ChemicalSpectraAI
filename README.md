@@ -239,6 +239,14 @@ Goldman, Samuel, Jiayi Xin, Joules Provenzano, and Connor W. Coley.
 
 
 
+
+
+
+
+* **Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data** [2026]  
+Hadi Tavassol, Wujing Xian, Eric First, Shashir Reddy, Vahab Mirrokni, MohammadHossein Bateni.  
+[arXiv:2612.28288 (2026)](https://doi.org/10.48550/arXiv.2612.28288) | [code](https://doi.org/10.5281/zenodo.19142375)  
+
 * **NMRPeak: a cross-modal learning system for molecular structure elucidation** [2026]  
 Xu, F., Hu, J., Zou, J. et al.  
 [Nat Commun (2026)](https://doi.org/10.1038/s41467-026-79806-w) | [code](https://github.com/Colin-Jay/NMRPeak)  
